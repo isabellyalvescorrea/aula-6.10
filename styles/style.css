@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: rgb(243, 243, 243);
+}
+
+.container {
+    display: grid;
+    grid-template-areas:
+    "header header"
+    "nav main"
+    "footer footer";
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
+    gap: 10px;
+    max-width: 1200px;
+    margin: 0;
+    height: 100vh;
+}
+
+header {
+    grid-area: header;
+    background-color: rgb(37, 37, 192);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    grid-area: nav;
+    color: #fff;
+    padding: 20px;
+    background-color: rgb(213, 213, 213);
+    position: sticky;
+    align-self: flex-start;
+    top: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+main {
+grid-area: main;
+text-align: center;
+}
+
+.sectionmain {
+padding: 20px;
+background-color: #fff;
+}
+
+.sectionproduto1 {
+    display: flex;
+
+}
+
+.sectionproduto2 {
+display: flex;
+}
+
+.flexitem {
+        border: solid 1px black;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 5px;
+}
+
+img {
+    max-width: 50%;
+}
+
+button {
+    background-color: seagreen;
+    color: #fff;
+    outline: oldlace;
+    padding: 20px;
+    cursor: pointer;
+}
